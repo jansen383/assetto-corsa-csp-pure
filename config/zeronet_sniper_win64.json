@@ -1,0 +1,7 @@
+{
+  "package": "zeronet-sniper-win64",
+  "target": "ZeroNet",
+  "version": "v2.5.5",
+  "arch": "x86_64",
+  "salt": "aa5eb6"
+}
