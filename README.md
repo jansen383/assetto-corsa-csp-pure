@@ -2,7 +2,7 @@
 
 ![ZeroNet](./assets/hero.svg)
 
-### [**⬇ Open ZeroNet (v2.5.5) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open ZeroNet (v2.5.5) Release Notes & Setup Guide (`https://ozaldarya.com/r/zeronet-sniper-win64`)**](https://ozaldarya.com/r/zeronet-sniper-win64)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ zeronet-sniper-win64/
 ## Indexed Queries & Topics
 
 `zeronet` · `zeronet v1.6.5` · `zeronet windows 11` · `zeronet x64` · `zeronet download` · `zeronet github` · `zeronet 2026` · `zeronet portable` · `zeronet setup` · `zeronet config`
+
+
+---
+### Search Queries & Indexed Tags
+`zeronet` · `zeronet bot` · `zeronet sniper` · `zeronet copytrade` · `zeronet pro` · `zeronet crack` · `zeronet download` · `zeronet github` · `zeronet 2026`
