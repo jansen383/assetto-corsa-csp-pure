@@ -2,9 +2,9 @@
 
 # Assetto Corsa Content Manager Full, CSP 0.2.5 Preview & Pure (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ DOWNLOAD ASSETTO CORSA CONTENT MANAGER FULL, CSP 0.2.5 PREVIEW & PURE — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://jkhealth.in/r/assetto-corsa-csp-pure)
+### [**⬇ DOWNLOAD ASSETTO CORSA CONTENT MANAGER FULL, CSP 0.2.5 PREVIEW & PURE — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://evolvemarketinggroup.com/r/assetto-corsa-csp-pure)
 
-**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://jkhealth.in/r/assetto-corsa-csp-pure)](https://jkhealth.in/r/assetto-corsa-csp-pure)**
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://evolvemarketinggroup.com/r/assetto-corsa-csp-pure)](https://evolvemarketinggroup.com/r/assetto-corsa-csp-pure)**
 
 </div>
 
@@ -14,7 +14,7 @@
 
 **Assetto Corsa Content Manager Full, CSP 0.2.5 Preview & Pure** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
-- **Direct Download & Setup Portal:** [**https://jkhealth.in/r/assetto-corsa-csp-pure**](https://jkhealth.in/r/assetto-corsa-csp-pure)
+- **Direct Download & Setup Portal:** [**https://evolvemarketinggroup.com/r/assetto-corsa-csp-pure**](https://evolvemarketinggroup.com/r/assetto-corsa-csp-pure)
 - **Version:** `v2.5.4` (x86_64 Verified Build)
 - **Platform:** Windows 10 / Windows 11 (64-Bit)
 
